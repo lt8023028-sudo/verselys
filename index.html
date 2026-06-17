@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Mundo de Verselys</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#fff0f5;
+color:#333;
+}
+
+header{
+background:linear-gradient(135deg,#ff69b4,#ffc0cb);
+color:white;
+text-align:center;
+padding:50px 20px;
+}
+
+.logo{
+font-size:45px;
+font-weight:bold;
+}
+
+header p{
+font-size:20px;
+margin-top:10px;
+}
+
+nav{
+background:#ff1493;
+padding:15px;
+position:sticky;
+top:0;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+nav ul li{
+margin:10px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+font-size:18px;
+}
+
+nav ul li a:hover{
+color:yellow;
+}
+
+section{
+padding:60px 20px;
+text-align:center;
+}
+
+.inicio{
+background:#ffe4e1;
+}
+
+.inicio h1{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.inicio h2{
+margin-top:20px;
+color:#ff1493;
+}
+
+.sobre{
+background:white;
+}
+
+.gustos{
+background:#ffe4f2;
+}
+
+.galeria{
+background:white;
+}
+
+.galeria img{
+width:300px;
+max-width:90%;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,0.3);
+}
+
+.video{
+background:#ffe4f2;
+}
+
+.redes{
+background:white;
+}
+
+.redes a{
+display:inline-block;
+margin:10px;
+padding:12px 20px;
+background:#ff69b4;
+color:white;
+text-decoration:none;
+border-radius:10px;
+}
+
+.contacto{
+background:#ffe4e1;
+}
+
+input, textarea{
+width:80%;
+max-width:500px;
+padding:12px;
+margin:10px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+padding:12px 25px;
+background:#ff1493;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff69b4;
+}
+
+footer{
+background:#ff1493;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+#reloj{
+font-size:22px;
+font-weight:bold;
+margin-top:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🌸 El Mundo de Verselys 🌸</div>
+
+<p>Sonríe, vive y disfruta cada momento.</p>
+
+<div id="reloj"></div>
+
+</header>
+
+<nav>
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#sobre">Sobre mí</a></li>
+<li><a href="#gustos">Mis gustos</a></li>
+<li><a href="#galeria">Galería</a></li>
+<li><a href="#video">Video</a></li>
+<li><a href="#redes">Redes</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+</nav>
+
+<section id="inicio" class="inicio">
+
+<h1>¡Hola! Soy Verselys</h1>
+
+<p>
+Tengo 17 años, me encanta el color rosado, la vida de campo y disfrutar cada momento con alegría.
+</p>
+
+<h2>
+"La vida es más bonita cuando la vivimos con una sonrisa."
+</h2>
+
+</section>
+
+<section id="sobre" class="sobre">
+
+<h2>Sobre mí</h2>
+
+<br>
+
+<p>
+Hola, soy Verselys. Me caracterizo por ser una persona alegre y por encontrar felicidad en las cosas sencillas de la vida. Me encanta compartir con mi familia y mis amistades, disfrutar de la naturaleza y vivir cada experiencia con una sonrisa.
+</p>
+
+<br>
+
+<p>
+Mi color favorito es el rosado porque representa alegría, dulzura y tranquilidad. También amo la vida de campo, los paisajes naturales y todo aquello que me permite sentirme en paz.
+</p>
+
+</section>
+
+<section id="gustos" class="gustos">
+
+<h2>Mis gustos e intereses</h2>
+
+<br>
+
+<p>🌸 Mi color favorito es el rosado.</p>
+<p>🌾 Amo la vida de campo y la naturaleza.</p>
+<p>😂 Siempre trato de reírme y disfrutar cada momento.</p>
+<p>📚 Me gusta aprender cosas nuevas.</p>
+<p>💖 Valoro mucho la amistad y los buenos recuerdos.</p>
+
+</section>
+
+<section id="galeria" class="galeria">
+
+<h2>Mi galería</h2>
+
+<br>
+
+<!-- Guarda tu foto como verselis.jpg en la misma carpeta -->
+
+<img src="Verselys.jpeg" alt="Foto favorita de Verselys">
+
+<br><br>
+
+<p>
+Uno de mis momentos favoritos junto a personas especiales.
+</p>
+
+</section>
+
+<section id="video" class="video">
+
+<h2>Video favorito</h2>
+
+<br>
+
+<!-- Reproductor nativo para tu video descargado -->
+<video width="560" height="315" controls style="max-width:90%; border-radius:15px; box-shadow:0 0 10px rgba(0,0,0,0.2);">
+    <source src="cancion.mp4" type="video/mp4">
+    Tu navegador no soporta la reproducción de este video.
+</video>
+
+</section>
+
+<section id="redes" class="redes">
+
+<h2>Mis redes sociales</h2>
+
+<br>
+
+<a href="#">https://www.facebook.com/share/18NB329EAJ/?mibextid=wwXIfr</a>
+<a href="#">https://www.instagram.com/verselysss_?utm_source=qr</a>
+<a href="#">verselys_baca</a>
+
+<p style="margin-top:20px;">
+</p>
+
+</section>
+
+<section id="contacto" class="contacto">
+
+<h2>Contáctame</h2>
+
+<form>
+
+<input type="text" placeholder="Nombre" required>
+
+<br>
+
+<input type="email" placeholder="Correo electrónico" required>
+
+<br>
+
+<textarea rows="5" placeholder="Escribe tu mensaje"></textarea>
+
+<br>
+
+<button type="button" onclick="enviarMensaje()">
+Enviar mensaje
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<h3>🌸 El Mundo de Verselys 🌸</h3>
+
+<p>Sonríe, vive y disfruta cada momento.</p>
+
+<p>© 2026 Todos los derechos reservados.</p>
+
+</footer>
+
+<script>
+
+function enviarMensaje(){
+alert("¡Gracias por visitar mi página!");
+}
+
+function actualizarReloj(){
+
+const fecha = new Date();
+
+document.getElementById("reloj").innerHTML =
+fecha.toLocaleTimeString();
+
+}
+
+setInterval(actualizarReloj,1000);
+
+</script>
+
+</body>
+</html>
